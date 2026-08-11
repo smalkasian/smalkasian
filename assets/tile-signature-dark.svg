@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" width="300" height="150" role="img" aria-label="FREE SIGNATURE CO, Email signature builder">
+<style>
+  .blob{animation:drift 24s ease-in-out infinite alternate}
+  @keyframes drift{from{transform:translate(0,0)}to{transform:translate(-30px,18px)}}
+  .glint{animation:glint 11s cubic-bezier(.4,0,.2,1) infinite}
+  @keyframes glint{0%{transform:translateX(0)}55%,100%{transform:translateX(880px)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+  <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="64"/>
+  </filter>
+  <filter id="fade" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="14"/>
+  </filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+  </filter>
+  <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.38"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="wedge" gradientUnits="userSpaceOnUse" cx="1215" cy="158" r="440">
+    <stop offset="0" stop-color="#4DB6F7" stop-opacity="0.24"/>
+    <stop offset="0.45" stop-color="#4DB6F7" stop-opacity="0.144"/>
+    <stop offset="1" stop-color="#4DB6F7" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="300" height="150" fill="#0B0F17"/>
+<g filter="url(#soft)"><ellipse class="blob b0" cx="150" cy="150" rx="150" ry="90" fill="#4DB6F7" opacity="0.22"/></g>
+<rect width="300" height="150" fill="url(#grid)"/>
+<clipPath id="tsignature"><rect x="8" y="8" width="284" height="134" rx="16"/></clipPath>
+<g clip-path="url(#tsignature)">
+  <rect x="8" y="8" width="284" height="134" fill="#FFFFFF" fill-opacity="0.055"/>
+  <rect x="8" y="8" width="284" height="74" fill="url(#edge)" opacity="0.10"/>
+  <rect x="8" y="8" width="284" height="134" filter="url(#grain)" opacity="0.05"/>
+  <rect class="glint" x="-232" y="8" width="220" height="134" fill="url(#sweep)"/>
+</g>
+<rect x="8" y="8" width="284" height="134" rx="16" fill="none"
+      stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+<path d="M24 8.5H276" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1"/>
+<g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
+  <text x="30" y="66" font-size="18.3" font-weight="600" letter-spacing="2.92"
+        textLength="236" lengthAdjust="spacingAndGlyphs" fill="#E9EFF7">FREE SIGNATURE CO</text>
+  <path d="M30 84H62" stroke="#4DB6F7" stroke-opacity="0.9" stroke-width="2"/>
+  <text x="30" y="112" font-size="13.5" letter-spacing="0.2" fill="#8C9BB0">Email signature builder</text>
+</g>
+</svg>
