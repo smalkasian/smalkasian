@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Samuel Malkasian, founder and chief technology officer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Samuel Malkasian, founder of Carpathian and commissioned cyber warfare officer">
 <style>
   .blob{animation:drift 26s ease-in-out infinite alternate}
   .b1{animation-duration:31s;animation-direction:alternate-reverse}
   @keyframes drift{from{transform:translate(0,0)}to{transform:translate(46px,-26px)}}
-  .glint{animation:glint 9s cubic-bezier(.4,0,.2,1) infinite}
-  @keyframes glint{0%{transform:translateX(0)}55%,100%{transform:translateX(1420px)}}
+  .glint{animation:glint 21s linear infinite}
+  @keyframes glint{0%,95%{transform:translateX(0)}100%{transform:translateX(1400px)}}
   .caret{animation:caret 1.15s steps(1) infinite}
   @keyframes caret{0%,50%{opacity:1}51%,100%{opacity:0}}
   .radar{transform-origin:1215px 158px;animation:spin 11s linear infinite}
@@ -16,6 +16,9 @@
 <defs>
   <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
     <feGaussianBlur stdDeviation="64"/>
+  </filter>
+  <filter id="edge-soft" x="-25%" y="-25%" width="150%" height="150%">
+    <feGaussianBlur stdDeviation="7"/>
   </filter>
   <filter id="fade" x="-30%" y="-30%" width="160%" height="160%">
     <feGaussianBlur stdDeviation="14"/>
@@ -29,9 +32,11 @@
     <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
   </linearGradient>
   <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
-    <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.16"/>
-    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="0" stop-color="#0F172A" stop-opacity="0"/>
+    <stop offset="0.34" stop-color="#0F172A" stop-opacity="0.04"/>
+    <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.34"/>
+    <stop offset="0.66" stop-color="#0F172A" stop-opacity="0.04"/>
+    <stop offset="1" stop-color="#0F172A" stop-opacity="0"/>
   </linearGradient>
   <radialGradient id="wedge" gradientUnits="userSpaceOnUse" cx="1215" cy="158" r="440">
     <stop offset="0" stop-color="#0F6FC4" stop-opacity="0.15"/>
@@ -42,19 +47,22 @@
     <path d="M34 0H0V34" fill="none" stroke="#0F172A" stroke-opacity="0.055" stroke-width="1"/>
   </pattern>
 </defs>
-<rect width="1200" height="320" fill="#E4EAF3"/>
-<g filter="url(#soft)"><ellipse class="blob b0" cx="250" cy="70" rx="300" ry="190" fill="#0F6FC4" opacity="0.15"/><ellipse class="blob b1" cx="1010" cy="280" rx="260" ry="170" fill="#0066CC" opacity="0.15"/></g>
-<rect width="1200" height="320" fill="url(#grid)"/>
 <clipPath id="gp"><rect x="28" y="28" width="1144" height="264" rx="22"/></clipPath>
-<g clip-path="url(#gp)">
-  <rect x="28" y="28" width="1144" height="264" fill="#FFFFFF" fill-opacity="0.72"/>
-  <rect x="28" y="28" width="1144" height="145" fill="url(#edge)" opacity="0.10"/>
-  <rect x="28" y="28" width="1144" height="264" filter="url(#grain)" opacity="0.035"/>
-  <rect class="glint" x="-212" y="28" width="220" height="264" fill="url(#sweep)"/>
+<mask id="mgp">
+  <rect x="28" y="28" width="1144" height="264" rx="22" fill="#FFFFFF" filter="url(#edge-soft)"/>
+</mask>
+<g mask="url(#mgp)">
+  <g clip-path="url(#gp)">
+    <rect x="28" y="28" width="1144" height="264" fill="#F4F7FB"/>
+    <g filter="url(#soft)"><ellipse class="blob b0" cx="250" cy="70" rx="300" ry="190" fill="#0F6FC4" opacity="0.07"/><ellipse class="blob b1" cx="1010" cy="280" rx="260" ry="170" fill="#0066CC" opacity="0.07"/></g>
+    <rect x="28" y="28" width="1144" height="264" fill="url(#grid)"/>
+    <rect x="28" y="28" width="1144" height="145" fill="url(#edge)" opacity="0.10"/>
+    <rect x="28" y="28" width="1144" height="264" filter="url(#grain)" opacity="0.035"/>
+    <g class="glint" style=""><rect x="-122" y="28" width="120" height="264" transform="skewX(-14)" fill="url(#sweep)"/></g>
+  </g>
+  <rect x="28" y="28" width="1144" height="264" rx="22" fill="none"
+        stroke="#0F172A" stroke-opacity="0.14" stroke-width="1"/>
 </g>
-<rect x="28" y="28" width="1144" height="264" rx="22" fill="none"
-      stroke="#0F172A" stroke-opacity="0.14" stroke-width="1"/>
-<path d="M50 28.5H1150" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1"/>
 <g clip-path="url(#gp)">
   <g fill="none" stroke="#0F6FC4" stroke-width="1">
     <circle cx="1215" cy="158" r="120" stroke-opacity="0.20"/>
@@ -68,21 +76,21 @@
     <path d="M1215 158L1655 158A440 440 0 0 0 1580 -88Z" fill="url(#wedge)" filter="url(#fade)"/>
     <path d="M1215 158L1655 158" stroke="#0F6FC4" stroke-opacity="0.38" stroke-width="1.2"/>
   </g></g>
-  <g fill="#0F6FC4">
-    <circle cx="1000" cy="100" r="2.5" opacity="0.75"/>
-    <circle cx="890" cy="222" r="2.5" opacity="0.75"/>
-    <circle cx="1064" cy="244" r="2.5" opacity="0.75"/>
-    <circle class="blip" cx="1000" cy="100" r="3" fill="none" stroke="#0F6FC4" style="animation-delay:-2.1s"/>
-    <circle class="blip" cx="890" cy="222" r="3" fill="none" stroke="#0F6FC4" style="animation-delay:-6.4s"/>
-    <circle class="blip" cx="1064" cy="244" r="3" fill="none" stroke="#0F6FC4" style="animation-delay:-9.2s"/>
+  <g fill="#C7124F">
+    <circle cx="1000" cy="100" r="2.5" opacity="0.85"/>
+    <circle cx="890" cy="222" r="2.5" opacity="0.85"/>
+    <circle cx="1064" cy="244" r="2.5" opacity="0.85"/>
+    <circle class="blip" cx="1000" cy="100" r="3" fill="none" stroke="#C7124F" style="animation-delay:-2.1s"/>
+    <circle class="blip" cx="890" cy="222" r="3" fill="none" stroke="#C7124F" style="animation-delay:-6.4s"/>
+    <circle class="blip" cx="1064" cy="244" r="3" fill="none" stroke="#C7124F" style="animation-delay:-9.2s"/>
   </g>
 </g>
 <g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
   <text x="72" y="112" font-size="52" font-weight="600" letter-spacing="7"
         textLength="628" lengthAdjust="spacingAndGlyphs" fill="#0B1220">SAMUEL MALKASIAN</text>
   <path d="M72 138H592" stroke="#0F6FC4" stroke-opacity="0.75" stroke-width="2"/>
-  <text x="72" y="178" font-size="17" letter-spacing="3.4" fill="#55627A">FOUNDER AND CHIEF TECHNOLOGY OFFICER, CARPATHIAN</text>
-  <text x="72" y="208" font-size="17" letter-spacing="3.4" fill="#55627A">CYBER WARFARE OFFICER, U.S. ARMY / FORMERLY APPLE</text>
+  <text x="72" y="178" font-size="17" letter-spacing="3.4" fill="#55627A">FOUNDER, CARPATHIAN</text>
+  <text x="72" y="208" font-size="17" letter-spacing="3.4" fill="#55627A">COMMISSIONED CYBER WARFARE OFFICER, U.S. ARMY</text>
   <g>
     <text x="72" y="254" font-size="17" fill="#0F6FC4">$</text>
     <text x="96" y="254" font-size="17" letter-spacing="0.6" textLength="520" lengthAdjust="spacingAndGlyphs" fill="#0B1220">cloud infrastructure, platform security, efficient ml</text>

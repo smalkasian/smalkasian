@@ -1,13 +1,13 @@
 <a href="https://carpathian.ai">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="Samuel Malkasian, founder and CTO at Carpathian" src="assets/header-light.svg" width="100%">
+    <img alt="Samuel Malkasian, founder of Carpathian" src="assets/header-light.svg" width="100%">
   </picture>
 </a>
 
 <p align="center">
-  Founder and CTO, <a href="https://carpathian.ai">Carpathian</a> &nbsp;&middot;&nbsp;
-  Cyber Warfare Officer, U.S. Army &nbsp;&middot;&nbsp; Formerly Apple
+  Founder, <a href="https://carpathian.ai">Carpathian</a> &nbsp;&middot;&nbsp;
+  Commissioned Cyber Warfare Officer, U.S. Army
 </p>
 
 <p align="center">
@@ -18,23 +18,32 @@
   <a href="https://carpathian.ai/publications">Publications</a>
 </p>
 
+<p align="center" width="100%">
+  I believe AI will redefine technology not because it is good, but because it is
+  unsustainable. In its current form it assumes unlimited compute, unlimited power, and
+  unlimited investor funding. Security is on the same trajectory: adversarial AI keeps
+  getting cheaper while the people adopting it are least equipped to defend themselves,
+  which makes security a design constraint rather than a feature. My applied research
+  builds for those limits. Carpathian hosts entirely on recycled e-waste and retired data
+  center hardware, Veritate is built to train LLMs on consumer compute, and Synevyr
+  connects distributed models so you reach data center performance without one.
+</p>
+
+<br>
+
+<a href="https://carpathian.ai">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/carpathian-dark.svg">
+    <img alt="Carpathian, cloud hosting, software development, AI hosting, and threat intelligence" src="assets/carpathian-light.svg" width="100%">
+  </picture>
+</a>
+
 <br>
 
 <table>
 <tr>
-<td width="50%"><a href="https://carpathian.ai/veritate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/veritate-dark.svg"><img alt="Veritate, an LLM training and inference engine hand written in C, no framework and no PyTorch" src="assets/veritate-light.svg" width="100%"></picture></a></td>
-<td width="50%"><a href="https://synevyr.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/synevyr-dark.svg"><img alt="Synevyr AI, an AI harness for cross region connectivity" src="assets/synevyr-light.svg" width="100%"></picture></a></td>
-</tr>
-</table>
-
-<br>
-
-<table>
-<tr>
-<td width="25%"><a href="https://carpathian.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-carpathian-dark.svg"><img alt="Carpathian, cloud hosting, software development, and AI hosting" src="assets/tile-carpathian-light.svg" width="100%"></picture></a></td>
-<td width="25%"><a href="https://carpathian.ai/veritate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-veritate-dark.svg"><img alt="Veritate, an LLM engine written in C" src="assets/tile-veritate-light.svg" width="100%"></picture></a></td>
-<td width="25%"><a href="https://freesignature.co"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-signature-dark.svg"><img alt="Free Signature Co, an email signature builder" src="assets/tile-signature-light.svg" width="100%"></picture></a></td>
-<td width="25%"><a href="https://synevyr.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-synevyr-dark.svg"><img alt="Synevyr AI, a cross region AI connectivity harness" src="assets/tile-synevyr-light.svg" width="100%"></picture></a></td>
+<td width="50%"><a href="https://carpathian.ai/veritate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/veritate-dark.svg"><img alt="Veritate, an open source LLM training platform written in Python and C" src="assets/veritate-light.svg" width="100%"></picture></a></td>
+<td width="50%"><a href="https://carpathian.ai/synevyr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/synevyr-dark.svg"><img alt="Synevyr AI, an AI harness for cross region connectivity" src="assets/synevyr-light.svg" width="100%"></picture></a></td>
 </tr>
 </table>
 
@@ -42,7 +51,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="Capability by domain: Python, Go, Rust, C and TypeScript; Flask, Celery, SQLAlchemy, MySQL and Redis; Next.js, React and Tailwind; Proxmox VE, Docker, Linux and WireGuard; intrusion detection, threat intel, RBAC, TOTP 2FA and CSP; PyTorch, CPU inference and training pipelines" src="assets/stack-light.svg" width="100%">
+  <img alt="Capability by domain: Python, Go, Rust, C, Assembly, TypeScript and JavaScript; Flask, Celery, SQLAlchemy, MySQL and Redis; Next.js, React, Tailwind, shadcn/ui, Framer Motion and Zustand; AWS, Azure, GCP, Carpathian Cloud, Kubernetes and Terraform; offensive operations, defensive operations, threat hunting and forensics; PyTorch, CUDA, Flash Attention, vLLM, llama.cpp, GGUF and QLoRA" src="assets/stack-light.svg" width="100%">
 </picture>
 
 <br>
